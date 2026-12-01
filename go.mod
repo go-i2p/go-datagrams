@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	github.com/go-i2p/common v0.1.70002-0.20261119215643-04ce16da67a0
-	github.com/go-i2p/go-i2cp v0.1.70002-0.20261119063923-a7e57224e8e2
+	github.com/go-i2p/go-i2cp v0.1.70002-0.20261119225148-663cb449c60a
 )
 
 require (
